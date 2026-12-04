@@ -1,0 +1,2 @@
+uart_communication.c:20:13:send_adc_packet	16	static
+uart_communication.c:29:6:uart_communiation_fsm	8	static
